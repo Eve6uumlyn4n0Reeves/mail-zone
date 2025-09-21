@@ -1,0 +1,8 @@
+[submodule "OutlookManager"]
+	path = OutlookManager
+	url = https://github.com/oDaiSuno/OutlookManager
+
+[submodule "firemailplus"]
+	path = firemailplus
+	url = https://github.com/fengyuanluo/firemailplus.git
+
